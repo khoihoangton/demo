@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nhà Xe Hoài Thương</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:Arial, sans-serif; background:#f8fafc; color:#333;}
+    a{text-decoration:none; color:inherit;}
+    header{
+      background:#004aad; color:#fff;
+      display:flex; justify-content:space-between; align-items:center;
+      padding:15px 40px;
+      position:sticky; top:0; z-index:1000;
+    }
+    header .logo{font-size:20px; font-weight:bold;}
+    header .cta{
+      background:#ffb703; color:#000; padding:8px 16px;
+      border-radius:6px; font-weight:bold; cursor:pointer;
+      transition: all 0.3s ease;
+    }
+    header .cta:hover {
+      background: #ff8c00;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .hero{
+      background:url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d') center/cover no-repeat;
+      color:#ffffff; text-align:center; padding:100px 20px;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.4);
+    }
+    .hero h1, .hero p, .hero .cta {
+      position: relative;
+      z-index: 1;
+    }
+    .hero h1{font-size:40px; margin-bottom:15px; text-shadow:0 2px 5px rgba(0,0,0,0.5);}
+    .hero p{font-size:18px; text-shadow:0 2px 4px rgba(0,0,0,0.4);}
+    .hero .cta{
+      margin-top:20px; display:inline-block;
+      background:#ffb703; color:#000; padding:10px 20px;
+      border-radius:6px; font-weight:bold;
+      transition: all 0.3s ease;
+    }
+    .hero .cta:hover {
+      background: #ff8c00;
+      color:#fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .process{max-width:1000px; margin:60px auto; text-align:center; padding:0 20px;}
+    .process h2{color:#004aad; margin-bottom:30px;}
+    .steps{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px;}
+    .step{
+      background:#fff; padding:20px; border-radius:10px;
+      box-shadow:0 3px 10px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+    .step h3{margin-top:10px; color:#004aad;}
+    .step:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+    .reviews {
+      background:#f1f5f9;
+      padding:40px 20px;
+      margin-top:30px;
+    }
+    .reviews h2{text-align:center; color:#004aad; margin-bottom:30px;}
+    .review-box{max-width:900px; margin:auto; display:grid; gap:20px;}
+    .review{
+      background:#fff; padding:20px; border-radius:10px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.05); font-size:15px;
+    }
+    .review strong{color:#004aad;}
+    .contact-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 1500;
+    }
+    .contact-buttons a {
+      width: 55px; height: 55px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-buttons a img {
+      width: 65%; height: 65%; object-fit: contain;
+    }
+    .contact-buttons a:hover {
+      transform: scale(1.15) rotate(5deg);
+    }
+    .contact-buttons a::after {
+      content: "";
+      position: absolute;
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      background: rgba(0,0,0,0.1);
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% {transform: scale(1); opacity: 0.6;}
+      70% {transform: scale(1.6); opacity: 0;}
+      100% {transform: scale(1); opacity: 0;}
+    }
+    footer {
+      background: #004aad;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #ffb703;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<div class="contact-buttons">
+  <a href="https://zalo.me/0978316491" target="_blank" class="zalo" title="Chat Zalo">
+    <img src="https://hidosport.vn/wp-content/uploads/2023/09/zalo-icon.png" alt="Zalo">
+  </a>
+  <a href="https://m.me/yourpage" target="_blank" class="messenger" title="Messenger">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968771.png" alt="Messenger">
+  </a>
+  <a href="tel:0978316491" class="phone" title="Gọi điện">
+    <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="Phone">
+  </a>
+</div>
+<body>
+  <header>
+    <div class="logo">Nhà Xe Hoài Thương - 0901 234 567</div>
+    <a href="book.html" class="cta">Đặt xe ngay</a>
+  </header>
+  <section class="hero">
+    <h1>Đà Nẵng – Quảng Ngãi</h1>
+    <p>An toàn – Nhanh chóng – Giá hợp lý</p>
+    <a href="book.html" class="cta">Đặt xe ngay</a>
+  </section>
+  <section class="process">
+    <h2>Quy trình đặt xe</h2>
+    <div class="steps">
+      <div class="step">📲<h3>Bước 1</h3><p>Điền form đặt xe</p></div>
+      <div class="step">📞<h3>Bước 2</h3><p>Nhân viên gọi xác nhận</p></div>
+      <div class="step">🚘<h3>Bước 3</h3><p>Tài xế đến đón tận nơi</p></div>
+      <div class="step">😊<h3>Bước 4</h3><p>Trải nghiệm hành trình an toàn</p></div>
+    </div>
+  </section>
+  <section class="reviews">
+    <h2>Khách hàng nói gì?</h2>
+    <div class="review-box">
+      <div class="review"><strong>Nguyễn Thành Minh</strong><br>“Xe mới, chạy êm, tài xế nhiệt tình.”</div>
+      <div class="review"><strong>Trần Phương Anh</strong><br>“Đặt nhanh chóng, giá hợp lý, tiện lợi.”</div>
+    </div>
+  </section>
+  <footer>
+    <p>Nhà Xe Hoài Thương - Hotline: 0901 234 567</p>
+  </footer>
+</body>
+</html>
